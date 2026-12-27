@@ -12,7 +12,7 @@ U Finder 是一款基於大語言模型（LLM）的智慧型大學推薦系統�
 - 📊 **資料視覺化**：直觀展示大學資訊與對比分析
 - ⚡ **高效能**：基於 FastAPI 的高效能後端 API
 - 🎨 **現代化介面**：採用 Vue 3 建構的響應式前端界面
-- � **安全保障**：雙因素認證 (2FA)、Passkey/WebAuthn、Cloudflare Turnstile
+- 🔐 **安全保障**：雙因素認證 (2FA)、Passkey/WebAuthn、Cloudflare Turnstile
 - 🛡️ **管理員儀表板**：使用者管理、LLM 成本監控、系統日誌
 - 💾 **可靠儲存**：PostgreSQL + Redis 確保資料安全與高效能
 
@@ -36,6 +36,8 @@ U Finder 是一款基於大語言模型（LLM）的智慧型大學推薦系統�
 - **HTTP 客戶端**: Axios
 
 ## 快速開始
+
+所有人都可以查閱[資料庫文件](docs/database)和[實體關聯圖](docs/database/images/dev_u_finder.png)。`backend` 和 `frontend` 是 Git 子模組。複製完整專案需要這兩個私有儲存庫的讀取權限。
 
 ### 後端設置
 
@@ -85,7 +87,7 @@ python run.py
 
 API 將在 `http://localhost:8000` 上可用。
 
-更多詳情請參閱[後端 README](backend/README.md)。
+更多詳情請參閱[後端 README](https://github.com/GRP-Team202511/u-finder-backend#readme)。
 
 ### 前端設置
 
@@ -112,7 +114,7 @@ pnpm dev
 
 管理員面板請參閱 `frontend/u-finder-admin/`。
 
-更多詳情請參閱[前端 README](frontend/README.md)。
+更多詳情請參閱[前端 README](https://github.com/GRP-Team202511/u-finder-frontend#readme)。
 
 ## 資料庫文檔
 

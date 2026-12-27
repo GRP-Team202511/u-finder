@@ -12,7 +12,7 @@ U Finder is an intelligent university recommendation system powered by large lan
 - 📊 **Data Visualization**: Intuitive display of university information and comparative analysis
 - ⚡ **High Performance**: FastAPI-based high-performance backend API
 - 🎨 **Modern UI**: Responsive frontend built with Vue 3
-- � **Security**: Two-factor authentication (2FA), Passkey/WebAuthn, Cloudflare Turnstile
+- 🔐 **Security**: Two-factor authentication (2FA), Passkey/WebAuthn, Cloudflare Turnstile
 - 🛡️ **Admin Dashboard**: User management, LLM cost monitoring, system logs
 - 💾 **Reliable Storage**: PostgreSQL + Redis ensures secure and high-performance data management
 
@@ -36,6 +36,8 @@ U Finder is an intelligent university recommendation system powered by large lan
 - **HTTP Client**: Axios
 
 ## Quick Start
+
+Anyone can view the [database documentation](docs/database) and [ER diagram](docs/database/images/dev_u_finder.png). The `backend` and `frontend` directories are Git submodules. To clone the full project, you need read access to both private repositories.
 
 ### Backend Setup
 
@@ -85,7 +87,7 @@ python run.py
 
 The API will be available at `http://localhost:8000`.
 
-For more details, see the [Backend README](backend/README.md).
+For more details, see the [Backend README](https://github.com/GRP-Team202511/u-finder-backend#readme).
 
 ### Frontend Setup
 
@@ -112,7 +114,7 @@ The application will be available at `http://localhost:5173`.
 
 For the admin panel, see `frontend/u-finder-admin/`.
 
-For more details, see the [Frontend README](frontend/README.md).
+For more details, see the [Frontend README](https://github.com/GRP-Team202511/u-finder-frontend#readme).
 
 ## Database Documentation
 
